@@ -27,23 +27,7 @@ This roadmap tracks the development progress of the personal portfolio platform,
 
 ---
 
-## Medium-Term Roadmap (3–6 Months)
-
-### 1. Interactive CLI Contact Terminal
-* Add a retro interactive CLI terminal modal in the contact section.
-* Support queries like `/help`, `/skills`, `/experience`, and `/download-cv` to enhance tech-centric user engagement.
-
-### 2. Progressive Web App (PWA) Setup
-* Configure Service Workers and manifest schemas for offline capability.
-* Cache structural elements and images to allow cached offline reads.
-
-### 3. Audio Feedback & Subtle HUD Micro-interactions
-* Integrate extremely subtle retro key-press audio clicks and visual scanline glitches.
-* Ensure all audio events respect the system `prefers-reduced-motion` and include a mute button.
-
----
-
-## Long-Term Roadmap (6+ Months)
+## Long-Term Roadmap & Optimizations
 
 ### 1. Google Search Console & Lighthouse Monitor
 * Integrate an automated build script checking Search Console URL inspection logs and mobile Lighthouse scores.
