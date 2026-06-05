@@ -27,7 +27,7 @@ This roadmap tracks the development progress of the personal portfolio platform,
 
 ---
 
-## Long-Term Roadmap & Optimizations
+## Medium-Term Roadmap & Optimizations
 
 ### 1. Google Search Console & Lighthouse Monitor
 * Integrate an automated build script checking Search Console URL inspection logs and mobile Lighthouse scores.
