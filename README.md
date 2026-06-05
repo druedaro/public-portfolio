@@ -1,24 +1,41 @@
-# David Rueda — Personal Portfolio & Showcase
+<div align="center">
+  <a href="https://davidrueda.vercel.app/en/" target="_blank">
+    <img src="https://img.icons8.com/wired/128/ef4444/source-code.png" alt="Developer Icon" width="70" height="70" />
+  </a>
 
-[![Live Demo](https://img.shields.io/badge/Demo-Live_Preview-red?style=for-the-badge&logo=vercel)](https://davidrueda.vercel.app/en/)
-[![Stack](https://img.shields.io/badge/Astro-React-blueviolet?style=for-the-badge&logo=astro)](https://astro.build/)
-[![TypeScript](https://img.shields.io/badge/TypeScript-Ready-blue?style=for-the-badge&logo=typescript)](https://www.typescriptlang.org/)
-[![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-Design-38B2AC?style=for-the-badge&logo=tailwind-css)](https://tailwindcss.com/)
+  # David Rueda Rosas
+  
+  ### ⚡ Frontend Developer & Technical SEO Specialist ⚡
+  
+  *Bridging modern web engineering with robust analytical and performance optimization methodologies.*
 
-This repository is the public showcase and documentation center for my personal portfolio. The application source code, configuration files, and assets are kept in a private repository, while this space documents the architecture, roadmap, and features of the project.
+  [![Live Demo](https://img.shields.io/badge/Demo-Live_Preview-red?style=for-the-badge&logo=vercel)](https://davidrueda.vercel.app/en/)
+  [![Astro](https://img.shields.io/badge/Astro-Framework-ff5d01?style=for-the-badge&logo=astro)](https://astro.build/)
+  [![React](https://img.shields.io/badge/React_19-Library-20232a?style=for-the-badge&logo=react)](https://react.dev/)
+  [![TypeScript](https://img.shields.io/badge/TypeScript-Strict_Types-blue?style=for-the-badge&logo=typescript)](https://www.typescriptlang.org/)
+  [![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-Design-38B2AC?style=for-the-badge&logo=tailwind-css)](https://tailwindcss.com/)
+  
+  <br />
+  
+  <img src="screenshots/hero-layout.gif" alt="David Rueda Portfolio HUD" width="85%" style="border-radius: 12px; border: 1px solid rgba(255, 255, 255, 0.1); box-shadow: 0 20px 40px rgba(0,0,0,0.3);" />
+
+</div>
+
+<br />
 
 ---
 
-## Live Demo
-* **App URL:** [davidrueda.vercel.app](https://davidrueda.vercel.app/en/)
-* **Source Code:** Private
+## 📋 Quick Overview
+
+| 🚀 Project Status | 🌐 Live Portfolio Showcase | 🛠️ Architecture Pattern | 🔒 Source Code |
+| :--- | :--- | :--- | :--- |
+| **Active Development** | [davidrueda.vercel.app](https://davidrueda.vercel.app/en/) | **Astro Islands (Partial Hydration)** | **Private Codebase** |
 
 ---
 
-## Project Overview
-My portfolio is designed to showcase my profile as a **Frontend Developer & Technical SEO Specialist**. Built with speed, responsiveness, and conversion-focused UX in mind, the platform bridges modern web engineering with robust analytical and performance optimization methodologies. 
+## 🎯 Repository Purpose
 
-The website functions as a clean, accessible hub displaying my professional timeline, academic background, certification catalog, core competencies, and interactive personal projects.
+This repository is the public showcase and documentation center for my personal portfolio. The application source code, server configuration files, and API modules are kept in a private repository, while this space documents the architecture, roadmap, and features of the project.
 
 ---
 
@@ -63,10 +80,6 @@ The website functions as a clean, accessible hub displaying my professional time
 
 ## Screenshots & Visual Showcase
 *Below is a visual preview of the portfolio sections. If you are browsing the repository local copy, visual resources can be found in the [screenshots/](file:///Users/david/Desktop/public-portfolio/public-portfolio/screenshots) folder.*
-
-### Hero & Interactive HUD
-*Clean dark mode layout featuring the developer profile, quick actions, and the custom console diagnostics HUD.*
-![Hero Section Layout](screenshots/hero-layout.gif)
 
 ### Specialization Accordions
 *Interactive services section displaying technical and technical-marketing specializations.*
