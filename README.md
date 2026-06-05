@@ -1,7 +1,7 @@
 <div align="center">
   <a href="https://davidrueda.vercel.app/en/" target="_blank">
-    <img src="https://img.icons8.com/wired/128/ef4444/source-code.png" alt="Developer Icon" width="70" height="70" />
-  </a>
+    <img src="https://github.com/user-attachments/assets/803c55b6-8e84-4780-8c9e-1654a239c47e" alt="Developer Icon" width="70" height="70" />
+
 
   # David Rueda Rosas
   
