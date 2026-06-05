@@ -66,7 +66,7 @@ The website functions as a clean, accessible hub displaying my professional time
 
 ### Hero & Interactive HUD
 *Clean dark mode layout featuring the developer profile, quick actions, and the custom console diagnostics HUD.*
-![Hero Section Layout](screenshots/hero-layout.png)
+![Hero Section Layout](screenshots/hero-layout.gif)
 
 ### Specialization Accordions
 *Interactive services section displaying technical and technical-marketing specializations.*
